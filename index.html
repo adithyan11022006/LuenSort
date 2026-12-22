@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luensort — Clean Cities &amp; Green Patent Marketplace</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%230b1f3a'%3E%3Cpath d='M12 2L4 6v6c0 5.25 3.4 9.74 8 11 4.6-1.26 8-5.75 8-11V6l-8-4z'/%3E%3Cpath d='M9 12.5l2 2 4-4.5' fill='none' stroke='%2322c55e' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css?v=3" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Clean Sticky Navigation Header -->
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a href="#/" class="brand" aria-label="Luensort Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2L4 6v6c0 5.25 3.4 9.74 8 11 4.6-1.26 8-5.75 8-11V6l-8-4z"/>
+            <path d="M9 12.5l2 2 4-4.5" stroke="#4ade80"/>
+          </svg>
+        </span>
+        <span class="brand-name">Luen<span class="brand-accent">sort</span></span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Primary navigation">
+        <a href="#/" data-nav="home">Home</a>
+        <a href="#/browse" data-nav="browse">Browse</a>
+        <a href="#/top-inventors" data-nav="top-inventors">Top Inventors</a>
+        <a href="#/pricing" data-nav="pricing">Pricing</a>
+        <span id="nav-dashboard-slot"></span>
+      </nav>
+
+      <div class="header-actions">
+        <div id="header-auth-slot"></div>
+
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <div class="container mobile-nav-inner">
+        <a href="#/" data-nav="home">Home</a>
+        <a href="#/browse" data-nav="browse">Browse Patents</a>
+        <a href="#/top-inventors" data-nav="top-inventors">Top Inventors</a>
+        <a href="#/pricing" data-nav="pricing">Pricing &amp; Fees</a>
+        <div id="mobile-nav-dashboard-slot"></div>
+        <div id="mobile-auth-slot"></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Active Error Simulation Indicator (only visible when user enables Simulate failure) -->
+  <div id="sim-active-bar" class="sim-active-bar" role="status" aria-live="polite" hidden>
+    <div class="container sim-active-inner">
+      <span><strong>Simulate failure is ON</strong> — verification, payment, transfer, and form saves will return errors so you can test recovery states.</span>
+      <button type="button" class="btn btn-sm btn-outline-white" id="sim-disable-btn">Turn off</button>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <main id="main-content" class="site-main" tabindex="-1">
+    <div id="app-root" aria-live="polite"></div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-grid">
+      <div class="footer-brand-col">
+        <a href="#/" class="brand brand-footer">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2L4 6v6c0 5.25 3.4 9.74 8 11 4.6-1.26 8-5.75 8-11V6l-8-4z"/>
+              <path d="M9 12.5l2 2 4-4.5" stroke="#4ade80"/>
+            </svg>
+          </span>
+          <span class="brand-name">Luen<span class="brand-accent-light">sort</span></span>
+        </a>
+        <p class="footer-copy">
+          The global marketplace connecting inventors and entrepreneurs to scale cleaner cities, smart waste systems, and green technology.
+        </p>
+        <p class="footer-disclaimer">
+          Frontend edition: accounts, verification, NDAs, escrow, and payments are simulated locally in your browser. Please do not upload real IDs or enter card details.
+        </p>
+      </div>
+
+      <div>
+        <h4>Marketplace</h4>
+        <ul>
+          <li><a href="#/browse">Browse Patents</a></li>
+          <li><a href="#/browse?green=1">Green Tech Collection</a></li>
+          <li><a href="#/top-inventors">Top Inventors</a></li>
+          <li><a href="#/pricing">Pricing &amp; Fees</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Workspace</h4>
+        <ul>
+          <li><a href="#/register">Create Account</a></li>
+          <li><a href="#/auth">Sign In</a></li>
+          <li><a href="#/inventor">Inventor Dashboard</a></li>
+          <li><a href="#/buyer">Buyer Dashboard</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Testing Controls</h4>
+        <p class="footer-copy" style="margin-top:0">
+          Changes persist in your browser session. Toggle failure mode to test error recovery flows.
+        </p>
+        <label class="footer-fail-switch" for="simulate-failure-toggle">
+          <input type="checkbox" id="simulate-failure-toggle" />
+          <span class="switch-track" aria-hidden="true"><span class="switch-thumb"></span></span>
+          <span>Simulate failure</span>
+        </label>
+        <div>
+          <button type="button" class="btn btn-sm btn-footer-reset" id="reset-demo-btn">Reset Sample Data</button>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 Luensort · Clean Cities &amp; Green IP Marketplace</span>
+      <span>Built for accessibility, privacy, and global innovation</span>
+    </div>
+  </footer>
+
+  <!-- Accessible Modal Container -->
+  <div id="modal-backdrop" class="modal-backdrop" hidden>
+    <div id="modal-dialog" class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title" tabindex="-1">
+      <div class="modal-header">
+        <h2 id="modal-title" class="modal-title">Dialog</h2>
+        <button type="button" class="icon-close-btn" id="modal-close-btn" aria-label="Close dialog">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M18 6 6 18M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+      <div id="modal-footer" class="modal-footer"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div id="toast-container" class="toast-container" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Scripts -->
+  <script src="data.js?v=3"></script>
+  <script src="app.js?v=3"></script>
+</body>
+</html>
