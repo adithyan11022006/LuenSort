@@ -1,6 +1,6 @@
 # Luensort
 
-http://127.0.0.1:8000/
+ https://adithyan11022006.github.io/LuenSort/
 
 A modern, frontend-only patent marketplace focused on **cleaner cities, waste management, and green technology**. Inventors can list and manage patent ideas while entrepreneurs, startups, and municipalities discover, save, license, or acquire them through a guided 5-step deal workflow.
 
